@@ -1,1 +1,1 @@
-Welcome to the Beacon wiki! You can help the wiki by contributing!
+Welcome to the Beacon wiki! You can with help the wiki by contributing!
