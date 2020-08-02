@@ -1,0 +1,1 @@
+Welcome to the Beacon wiki! You can help the wiki by contributing!
