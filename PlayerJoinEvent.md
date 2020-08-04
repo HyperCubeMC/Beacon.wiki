@@ -1,5 +1,5 @@
 # Player Join Event
-### <div align="left"><a href="https://github.com/The-HyperZone/Beacon/wiki/_new/Setup">Previous (Setup)</a></div> <div align="right"><a href="">Next (N/A)</a></div>
+### <div align="left"><a href="https://github.com/The-HyperZone/Beacon/wiki/Setup">Previous (Setup)</a></div> <div align="right"><a href="">Next (N/A)</a></div>
 
 The PlayerJoinEvent is a listening event that activates when a Player join's the server. <br>
 To register an event, instantiate the event class, and register it through BeaconEventManager like so: <br>
