@@ -5,7 +5,7 @@ Beacon is a server-side plugin api/plugin development helper for fabric. Beacon 
 
 <div align="middle">
    Type or copy the following into the terminal: <br>
-   <code>$ git clone https://github.com/The-HyperZone/Beacon-Example-Plugin.git Beacon</code>
+   <code>$ git clone https://github.com/The-HyperZone/Beacon.git</code>
 </div> <br>
 
 This will download and create the necessary source files for Beacon to be built as a dependency. If you're new to fabric, or just generally need to update your sources and caches, run these commands:
