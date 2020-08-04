@@ -1,1 +1,1 @@
-<a href="">This is just a quick test, don't mind it!</a>
+<a href="https://github.com/The-HyperZone/Beacon/wiki">Home</a>
