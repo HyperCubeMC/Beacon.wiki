@@ -1,5 +1,5 @@
 # Beacon Setup
-### <div align="right"><a href="">Next (N/A)</a></div>
+### <div align="right"><a href="https://github.com/The-HyperZone/Beacon/wiki/PlayerJoinEvent">Next (PlayerJoinEvent)</a></div>
 
 Beacon is a server-side plugin api/plugin development helper for fabric. Beacon combines the power of plugins and server-side mods to achieve a broader spectrum than normal plugins and greatly eases the burden of writing server-side code.
 
