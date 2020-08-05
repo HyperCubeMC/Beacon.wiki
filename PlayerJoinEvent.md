@@ -11,8 +11,9 @@ In this code example, PlayerJoinedEvent implements BeaconEventListener and uses 
 
     @BeaconEventHandler(value = BeaconPlayerJoinEvent.class)
     public static void PlayerJoinEvent(ClientConnection clientConnection, ServerPlayerEntity playerEntity, CallbackInfo callbackInfo) {
-        playerEntity.sendMessage(playerEntity.getName(), false);
+        LiteralText text = new LiteralText("Welcome " + playerEntity.getName() + " to the server!");
+        playerEntity.sendMessage(text, false);
     }
 }</code></pre>
 
-Remember that playerEntity.getName() returns a Text object instead of a String!
+See ya in the next tutorial 👍!
