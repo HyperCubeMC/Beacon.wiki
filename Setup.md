@@ -9,8 +9,8 @@ Beacon is a server-side plugin api/plugin development helper for fabric. Beacon 
 </div> <br>
 
 This will download and create the necessary source files for Beacon to be built as a dependency. If you're new to fabric, or just generally need to update your sources and caches, run these commands:
-   <code><pre>$ gradlew genSources
-$ gradlew build</pre></code>
+   <pre><code>$ gradlew genSources
+$ gradlew build</code></pre>
 
 This will generate the latest sources provided by Beacon and will build the project. If you are wanting to particularly edit Beacon's source code, make run configurations for your IDE available at <a href="https://fabricmc.net/wiki/tutorial:setup">Fabric's website</a> <br>
 
